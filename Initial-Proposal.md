@@ -38,13 +38,13 @@ Challenges presented by the project:
 * Week 3:
   * Add features for investment advice
  
-Nature of End-Product
+### Nature of End-Product
 Proposed features:
-Search bar
-	→ Allows the user to search for a particular stock and brings it up if it’s in the database
-Graphs
-	→ Plots each stock’s value over a given period of time to track its volatility and identify 
+* Search bar
+  * Allows the user to search for a particular stock and brings it up if it’s in the database
+* Graphs
+  * Plots each stock’s value over a given period of time to track its volatility and identify 
 factors important to its valuation (i.e. whether the company should be invested in or not)
-Valuation 
-	→ Looks at the data for each company and evaluates based on certain parameters whether a 
+* Valuation 
+  * Looks at the data for each company and evaluates based on certain parameters whether a 
 company should be invested in or sold
